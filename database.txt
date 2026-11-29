@@ -2040,3 +2040,4 @@
 [2026/11/29 7:35:02] Game: ASMR Makeover Beauty | Device: Amazon KFONWI | ID: 3394cf98-b98f-463b-a2d3-6e84e3e52178
 [11/28/2026 6:01:36 PM] Game: 99 Night survival challange | Device: Amazon KFTUWI | ID: 8a58a07a-fa5a-48b6-a20c-b5132d622c67
 [11/28/2026 6:09:01 PM] Game: Wedding Day DressUp | Device: Amazon KFTUWI | ID: 8e50fd9c-71cf-453e-ad67-52d862b81280
+[11/28/2026 6:00:56 PM] Game: Crazy Makeover Artist | Device: Amazon KFTUWI | ID: 10b0cb13-1fe2-4d73-874a-ba4d3d979a3c
