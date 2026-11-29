@@ -2044,3 +2044,4 @@
 [11/28/2026 4:07:55 PM] Game: Crazy Makeover Artist | Device: Amazon KFTRPWI | ID: 584cbe74-618b-4225-9252-7cc4951a6f3d
 [28/11/2026 4:39:24 PM] Game: ASMR Makeover Beauty | Device: Amazon KFRAWI | ID: 5920a16b-d68a-4107-aedb-d30576e0771b
 [28/11/2026 4:49:36 PM] Game: Wedding Day DressUp | Device: Amazon KFRAWI | ID: 5920a16b-d68a-4107-aedb-d30576e0771b
+[11/28/2026 5:55:57 PM] Game: Doll Project | Device: Amazon KFQUWI | ID: 04a16a1e-0df5-4da8-b73a-9de52115d230
