@@ -2101,3 +2101,4 @@
 [30/11/2026 7:57:01] Game: Rope hero  games | Device: Amazon KFONWI | ID: c5fb6170-32ec-46dc-8f23-fa8ab808ac7e
 [30/11/2026 9:41:34] Game: Steal And Run Game | Device: Amazon KFTUWI | ID: 07705b48-f3b0-4b90-8300-01cd20687538
 [30/11/2026 15:19:16] Game: Wedding Day DressUp | Device: Amazon KFRAPWI | ID: 77fc886a-9269-4da6-b46d-70fbde7f06a1
+[30.11.2026 18:27:34] Game: Crazy Makeover Artist | Device: Amazon KFRAPWI | ID: 06c700db-860a-4daa-a78d-b73e5a7df9b2
