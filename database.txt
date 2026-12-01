@@ -2123,3 +2123,4 @@
 [01/12/2026 7:02:10] Game: Rope hero  games | Device: Amazon KFONWI | ID: c5fb6170-32ec-46dc-8f23-fa8ab808ac7e
 [12/1/2026 8:10:10 AM] Game: Hole Master | Device: Amazon KFONWI | ID: 651cab05-f1ec-40b7-a6f9-adcd8c7dc74d
 [01.12.2026 17:11:09] Game: Soccer Game | Device: Amazon KFTUWI | ID: 14e454aa-178c-4a57-908b-2fc622e6cd52
+[12/1/2026 8:37:29 AM] Game: ASMR Makeover Beauty | Device: Amazon KFTUWI | ID: 30071f04-348c-4000-b1ae-cfe4c37d2e68
