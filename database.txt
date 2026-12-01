@@ -2116,3 +2116,4 @@
 [30/11/2026 20:22:08] Game: Rope hero  games | Device: Amazon KFONWI | ID: c5fb6170-32ec-46dc-8f23-fa8ab808ac7e
 [11/30/2026 7:02:17 PM] Game: Crazy Makeover Artist | Device: Amazon KFTUWI | ID: 848dc508-2271-4141-ba55-48f333178bfb
 [11/30/2026 9:17:32 PM] Game: Crazy Makeover Artist | Device: Amazon KFMAWI | ID: 5b80a4d8-f4ab-4bb0-9920-8e5c1af8e416
+[11/30/2026 8:16:31 PM] Game: Hole Master | Device: Amazon KFRAPWI | ID: 00000000-0000-0000-0000-000000000000
