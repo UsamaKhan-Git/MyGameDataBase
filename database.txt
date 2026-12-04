@@ -2191,3 +2191,4 @@
 [12/3/2026 8:27:54 PM] Game: Crazy Makeover Artist | Device: Amazon KFRAPWI | ID: c270b019-108d-4dd2-a9e7-850728c85765
 [2026-12-03 7:48:48 PM] Game: Steal And Run Game | Device: Amazon KFQUWI | ID: 00000000-0000-0000-0000-000000000000
 [12/3/2026 10:18:18 PM] Game: Hole Master | Device: Amazon KFRAPWI | ID: e6bb316a-ea2c-4d06-acdc-d74b706b7a38
+[12/3/2026 9:23:44 PM] Game: Granny Annty | Device: Amazon KFTRWI | ID: 9b372c31-0bd5-474c-8c27-ca97125d9c88
