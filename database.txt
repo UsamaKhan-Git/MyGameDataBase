@@ -2267,3 +2267,4 @@
 [12/5/2026 3:14:24 PM] Game: Steal And Run Game | Device: Amazon KFQUWI | ID: 00000000-0000-0000-0000-000000000000
 [12/5/2026 12:30:50 PM] Game: Doll Project | Device: Amazon KFONWI | ID: 54af88a2-6906-44ab-842e-ec63b197acf5
 [2026/12/06 5:31:07] Game: ASMR Makeover Beauty | Device: Amazon KFTUWI | ID: 94221700-72c1-49ed-af3c-3b575cf5e570
+[12/5/2026 10:42:52 AM] Game: Crazy Makeover Artist | Device: Amazon KFRAPWI | ID: 34ec1936-2feb-496a-ad58-43545983b8bf
