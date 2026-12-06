@@ -2281,3 +2281,4 @@
 [05/12/2026 06:53:23 p. m.] Game: Hole Master | Device: Amazon KFRAWI | ID: b9ada6d0-1b01-4b7f-8096-bfa2907b7bb5
 [2026/12/06 10:28:05] Game: 99 Night survival | Device: Amazon KFONWI | ID: e6af6069-a5ce-47d7-8202-2cf4d4ccc991
 [12/5/2026 5:38:23 PM] Game: Crazy Makeover Artist | Device: Amazon KFONWI | ID: 54af88a2-6906-44ab-842e-ec63b197acf5
+[2026-12-05 7:32:49 PM] Game: Steal And Run Game | Device: Amazon KFQUWI | ID: 00000000-0000-0000-0000-000000000000
