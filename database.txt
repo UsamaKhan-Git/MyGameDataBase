@@ -2284,3 +2284,4 @@
 [2026-12-05 7:32:49 PM] Game: Steal And Run Game | Device: Amazon KFQUWI | ID: 00000000-0000-0000-0000-000000000000
 [2026-12-05 7:53:30 PM] Game: Steal And Run Game | Device: Amazon KFQUWI | ID: 00000000-0000-0000-0000-000000000000
 [12/5/2026 10:09:37 PM] Game: Naughty Baby | Device: Amazon KFTUWI | ID: c2684301-56aa-41e1-8486-a10b5a71258d
+[12/5/2026 6:58:33 PM] Game: Crazy Makeover Artist | Device: Amazon KFRAPWI | ID: 34ec1936-2feb-496a-ad58-43545983b8bf
