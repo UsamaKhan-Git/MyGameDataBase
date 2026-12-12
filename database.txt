@@ -2446,3 +2446,4 @@
 [12/11/2026 4:26:31 PM] Game: Crazy Makeover Artist | Device: Amazon KFRASWI | ID: cbba9671-3460-4633-8f75-1a4da1195dc8
 [12/11/2026 7:29:50 PM] Game: Build Plane Game | Device: Amazon KFTUWI | ID: d8b6c365-afa5-4654-8ef4-8d17087de699
 [12/11/2026 7:33:49 PM] Game: Wedding Day DressUp | Device: Amazon KFTRWI | ID: 5bbfdebc-62d2-4a04-b583-adaccf6972a1
+[12/11/2026 7:37:36 PM] Game: Steal And Run Game | Device: Amazon KFQUWI | ID: 00000000-0000-0000-0000-000000000000
