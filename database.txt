@@ -2475,3 +2475,4 @@
 [12/12/2026 6:17:58 PM] Game: ASMR Makeover Beauty | Device: Amazon KFRAPWI | ID: 9fffcee2-538a-4c48-a9e2-0e62446f6684
 [12/12/2026 6:23:26 PM] Game: Wedding Day DressUp | Device: Amazon KFRAPWI | ID: 9fffcee2-538a-4c48-a9e2-0e62446f6684
 [12/12/2026 6:26:50 PM] Game: Steal And Run Game | Device: Amazon KFTUWI | ID: 9e9c0e04-8ab2-44e5-bd6e-a92018202c5a
+[12/12/2026 7:47:08 PM] Game: Crazy Makeover Artist | Device: Amazon KFONWI | ID: 4e9681dd-05d3-4b27-add6-4d92620169ef
