@@ -2556,3 +2556,4 @@
 [15/12/2026 16:03:58] Game: IceCream Cone | Device: Amazon KFTUWI | ID: d5113d60-b380-424f-8197-b30f88128df5
 [12/15/2026 5:05:44 PM] Game: 99 Night survival challange | Device: Amazon KFTRWI | ID: 1fb3a175-2048-4961-ac98-45f006348bd1
 [12/15/2026 5:24:53 PM] Game: Hole Master | Device: Amazon KFRAWI | ID: 9001080c-4b88-4caf-be41-625abcd0bfc2
+[12/15/2026 5:42:21 PM] Game: Rope hero  games | Device: Amazon KFRAPWI | ID: dadfbada-84bd-49e7-a7f8-aa392e341b3f
