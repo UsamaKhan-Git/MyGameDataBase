@@ -2585,3 +2585,4 @@
 [12/16/2026 5:47:46 PM] Game: Moto Bike Race | Device: Amazon KFRAWI | ID: f06f3b54-c489-4ae3-ab01-17048db140ed
 [12/16/2026 5:14:57 PM] Game: ASMR Makeover Beauty | Device: Amazon KFRAPWI | ID: ede0150e-4f76-43ac-a4e1-4f8393075f8e
 [16/12/2026 18:46:39] Game: Crazy Makeover Artist | Device: Amazon KFTUWI | ID: 9c738533-e85d-42c0-8c7f-6da417b8d68a
+[12/16/2026 5:48:09 PM] Game: Crazy Makeover Artist | Device: Amazon KFRAWI | ID: fed127f9-cd63-4193-a514-d0a8d7ad8b56
