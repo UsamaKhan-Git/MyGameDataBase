@@ -2625,3 +2625,4 @@
 [18/12/2026 1:00:53 PM] Game: Hole Master | Device: Amazon KFQUWI | ID: ce5153dd-d47d-488a-85eb-738ce57497c1
 [12/18/2026 1:04:45 PM] Game: Eye Art Game | Device: Amazon KFTUWI | ID: 52a8fa9c-43e0-4d32-8a6b-e7be88181f3b
 [18/12/2026 12:56:43 p. m.] Game: 99 Night survival challange | Device: Amazon KFONWI | ID: 04e01d47-769b-494b-9425-9c7e267856bb
+[12/18/2026 3:46:08 PM] Game: Crazy Makeover Artist | Device: Amazon KFTUWI | ID: 0cd14bac-d5f4-46d2-8f7a-57d0287277f2
