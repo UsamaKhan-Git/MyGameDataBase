@@ -2814,3 +2814,4 @@
 [12/21/2026 10:13:26 PM] Game: Crazy Makeover Artist | Device: Amazon KFTUWI | ID: 605a87cd-1b89-4f1d-9bd4-3977e167faf8
 [2026-12-21 8:16:19 PM] Game: Steal And Run Game | Device: Amazon KFQUWI | ID: 00000000-0000-0000-0000-000000000000
 [12/21/2026 8:20:47 PM] Game: Crazy Makeover Artist | Device: Amazon KFRAPWI | ID: 6b2645c0-95e4-4d8b-82ed-42ffad662bd4
+[12/21/2026 7:42:03 PM] Game: 99 Night survival challange | Device: Amazon KFRAPWI | ID: 443b49a3-c14b-48de-89eb-e40754bce2bd
