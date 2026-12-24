@@ -2933,3 +2933,4 @@
 [12/24/2026 9:41:05 AM] Game: 99 Night survival challange | Device: Amazon KFONWI | ID: a12ada85-c4f9-4ed3-8d72-379b1a86beeb
 [24/12/2026 15:45:30] Game: ASMR Makeover Beauty | Device: Amazon KFQUWI | ID: afcc5d99-8e27-4b03-810c-68bda3168d3f
 [24/12/2026 15:48:37] Game: ASMR Makeover Beauty | Device: Amazon KFQUWI | ID: afcc5d99-8e27-4b03-810c-68bda3168d3f
+[12/24/2026 10:03:02 AM] Game: Slime Maker Simulator | Device: Amazon KFSNWI | ID: ed13a8f1-7e95-42c7-a146-1c03acec19a0
