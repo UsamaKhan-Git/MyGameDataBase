@@ -2905,3 +2905,4 @@
 [23/12/2026 18:28:35] Game: Rope hero  games | Device: Amazon KFTUWI | ID: 496f99df-1d6f-47a1-931f-b71a4d75e59d
 [12/23/2026 6:50:02 PM] Game: Steal And Run Game | Device: Amazon KFRAPWI | ID: 2a4ae657-7c48-4dd1-b943-aa47b3d790db
 [12/23/2026 7:57:35 PM] Game: Doll Project | Device: Amazon KFTUWI | ID: 90cbf28f-dc12-4e7e-a588-eac2eceffb9c
+[12/23/2026 6:26:40 PM] Game: Crazy Makeover Artist | Device: Amazon KFTRPWI | ID: d3579ad5-c483-4a58-8f1e-e0978e09af10
