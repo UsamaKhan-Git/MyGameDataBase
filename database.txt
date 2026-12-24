@@ -2917,3 +2917,4 @@
 [12/24/2026 12:42:56 AM] Game: Crazy Makeover Artist | Device: Amazon KFTUWI | ID: 653c18b7-f7eb-4a73-900f-84445f59f7c8
 [24.12.2026 10:20:27] Game: Hole Master | Device: Amazon AFTKM | ID: ab5ed550-53c9-434e-8dd1-99b75f213967
 [24.12.2026 10:31:11] Game: Steal And Run Game | Device: Amazon KFRAWI | ID: 00000000-0000-0000-0000-000000000000
+[24/12/2026 11:31:03] Game: ASMR Makeover Beauty | Device: Amazon KFMAWI | ID: 4a1dc4a7-011c-4451-bf42-ba258c5c9a20
