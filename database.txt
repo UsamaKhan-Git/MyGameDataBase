@@ -2970,3 +2970,4 @@
 [25/12/2026 14:07:51] Game: Rope hero  games | Device: Amazon KFTRWI | ID: 1f98f514-cc65-484d-99f9-666b7e610bad
 [25/12/2026 19:26:15] Game: ASMR Makeover Beauty | Device: Amazon KFQUWI | ID: afcc5d99-8e27-4b03-810c-68bda3168d3f
 [2026-12-25 14:55:47] Game: Crazy Makeover Artist | Device: Amazon KFRAPWI | ID: 3c0316cf-de61-4552-be5b-d517d5b60324
+[25.12.2026 20:58:35] Game: Crazy Makeover Artist | Device: Amazon KFONWI | ID: 8f337723-d76a-4a00-8c43-5a775ffb89ee
