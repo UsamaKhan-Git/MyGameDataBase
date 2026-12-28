@@ -3109,3 +3109,4 @@
 [28/12/2026 12:31:39] Game: Granny Annty | Device: Amazon KFONWI | ID: 15369d09-7f44-46b0-8862-f10d03c9bd22
 [12/28/2026 8:41:58 AM] Game: Crazy Makeover Artist | Device: Amazon KFTUWI | ID: 3d4c29d4-579d-429a-a4ab-518d0d7f5ca6
 [12/28/2026 6:28:50 PM] Game: ASMR Makeover Beauty | Device: Amazon KFTUWI | ID: 9661c087-8c50-4ca9-9d1c-8049de6eedd6
+[12/28/2026 12:31:02 PM] Game: Crazy Makeover Artist | Device: Amazon KFRASWI | ID: 940b0e28-983f-4b24-ac65-37582210c6a7
