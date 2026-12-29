@@ -3183,3 +3183,4 @@
 [29/12/2026 14:28:59] Game: Wedding Day DressUp | Device: Amazon KFONWI | ID: dd35eb4d-bdfb-4d42-9faa-1c665f39becb
 [12/29/2026 11:45:15 AM] Game: Crazy Makeover Artist | Device: Amazon KFONWI | ID: 4f4ecb3c-06c9-475a-8c85-ad3643460aa6
 [29/12/2026 14:00:21] Game: Rope hero  games | Device: Amazon KFONWI | ID: c5fb6170-32ec-46dc-8f23-fa8ab808ac7e
+[29/12/2026 19:07:55] Game: Crazy Makeover Artist | Device: Amazon KFRAPWI | ID: 222288b2-6a05-4945-97c2-cb16a49f6eab
