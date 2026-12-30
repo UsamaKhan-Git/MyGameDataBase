@@ -3210,3 +3210,4 @@
 [12/29/2026 7:23:59 PM] Game: Granny Annty | Device: Amazon KFRAWI | ID: 5b6bff1b-b761-4a23-b05b-8a4f2059c0dd
 [12/29/2026 7:29:13 PM] Game: 99 Night survival challange | Device: Amazon KFRAWI | ID: 5b6bff1b-b761-4a23-b05b-8a4f2059c0dd
 [12/29/2026 7:32:24 PM] Game: 99 Night survival challange | Device: Amazon KFRAWI | ID: 5b6bff1b-b761-4a23-b05b-8a4f2059c0dd
+[12/29/2026 10:09:14 PM] Game: Crazy Makeover Artist | Device: Amazon KFONWI | ID: ee3aee98-6fed-4821-98bf-9ecd2b818d8d
