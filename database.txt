@@ -3295,3 +3295,4 @@
 [31.12.2026 10:34:03] Game: Crazy Makeover Artist | Device: Amazon KFRAPWI | ID: 47234f74-26b8-41fc-baee-e436672ca815
 [31-12-2026 15:17:35] Game: IceCream Cone | Device: Amazon KFRASWI | ID: 4ecb86d5-0f3f-417a-a357-b36edaf869b9
 [31.12.2026 11:33:45] Game: Hole Master | Device: Amazon KFRAPWI | ID: 8ca6b5fb-3176-4dd7-bd87-933d9705c131
+[31/12/2026 11:22:18] Game: 99 Night survival challange | Device: Amazon KFTRWI | ID: ccacec9e-8d26-4d3e-a24d-1b64a30f3a38
