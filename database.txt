@@ -3340,3 +3340,4 @@
 [12/31/2026 5:02:07 PM] Game: Crazy Makeover Artist | Device: Amazon KFTUWI | ID: f018c639-d16f-49ef-9367-0df0a1a64bd2
 [12/31/2026 4:06:38 PM] Game: Crazy Makeover Artist | Device: Amazon KFRAPWI | ID: fbced827-40c4-4011-ac86-f482a2d754e7
 [12/31/2026 4:24:08 PM] Game: Crazy Makeover Artist | Device: Amazon KFTUWI | ID: a493a34b-f6ab-45ff-9065-a11ef6d793b1
+[12/31/2026 4:25:26 PM] Game: ASMR Makeover Beauty | Device: Amazon KFONWI | ID: 6023c397-1a6c-4efe-9c6d-e910685b61a2
