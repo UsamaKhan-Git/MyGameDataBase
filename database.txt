@@ -3326,3 +3326,4 @@
 [12/31/2026 11:52:48 AM] Game: Steal And Run Game | Device: Amazon KFTUWI | ID: 0c954534-acda-40ae-8d88-aefe9b07817e
 [12/31/2026 12:57:48 PM] Game: 99 Night survival challange | Device: Amazon KFTRWI | ID: 179aa367-dc1a-4844-a7e6-0e68c285bc64
 [31/12/2026 19:22:34] Game: 99 Night survival challange | Device: Amazon KFONWI | ID: 1c6acb86-d9ed-43c0-a212-81735834dece
+[12/31/2026 12:31:57 PM] Game: ASMR Makeover Beauty | Device: Amazon KFTRWI | ID: a0c7481f-e355-4c1c-b307-1187b7db8410
