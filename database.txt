@@ -3281,3 +3281,4 @@
 [12/30/2026 8:31:46 PM] Game: Crazy Makeover Artist | Device: Amazon KFRAPWI | ID: ae236d6e-46ca-4f31-9566-c3104f793485
 [12/30/2026 7:52:50 PM] Game: Crazy Makeover Artist | Device: Amazon KFRAWI | ID: d305f9ed-6cc8-4cb7-9a51-0d385530fc83
 [12/30/2026 10:08:58 PM] Game: Crazy Makeover Artist | Device: Amazon KFTRWI | ID: b17b785d-f28a-49e2-8557-13755b20d7b1
+[12/30/2026 9:32:54 PM] Game: Granny Annty | Device: Amazon KFTUWI | ID: 9c176d7d-2bdb-459e-8d55-89b302fc24be
